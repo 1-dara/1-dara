@@ -3,83 +3,112 @@
 <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="150"/>
 
 # Hi, I'm Irene <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/>
-### Backend Software Engineer
+### Data Analyst with a Backend Edge
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://irene-okon.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/1-dara)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1ireneokon@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOURUSERNAME)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://irene-okon.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1-dara)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ireneokon01@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/irene-okon-1a7005432)
 
-![](https://komarev.com/ghpvc/?username=1-dara&style=flat-square&color=blueviolet)
+![](https://komarev.com/ghpvc/?username=1-dara&style=for-the-badge&color=blueviolet)
 
-<img src="./assets/software-girl.jpeg" width="500" height="200">
 </div>
 
 ---
 
-##  About Me
+## About Me
 
-I'm a Backend Software Engineer who enjoys designing and building scalable, secure, and production-ready backend systems. My primary stack includes **Python/FastAPI**, **Node.js/TypeScript**, and **Laravel/PHP**, where I develop RESTful APIs, architect databases, implement secure authentication, optimize performance, and deploy cloud-native applications.
+I'm a **Data Analyst who builds the full pipeline**. I don't just create dashboards — I write the Python scripts that pull data from APIs, design the PostgreSQL databases that store it, run the SQL analysis that finds the insights, and build the Tableau/Looker Studio dashboards that communicate them.
 
-I enjoy solving complex backend problems and writing clean, maintainable code that powers real-world products. My repositories reflect hands-on experience across multiple backend ecosystems, featuring production-style APIs, robust authentication, caching, and scalable architectures.
+Because of my backend engineering background, I understand data at the source: how it's structured, where it breaks, and how to automate it so dashboards update themselves without manual work. Most analysts stop at the visualization. I build the engine behind it.
 
--  Open to remote Backend Engineer roles 
--  Always learning something new
+- **Focused on:** Public health, finance, and live data pipelines.
+- **Differentiator:** I automate my own data pipelines using GitHub Actions — two of my dashboards update themselves hourly.
 
 ---
 
-##  Languages & Tools
+## Technical Toolkit
 
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Eloquent-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/OAuth2-4285F4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Laravel%20Sanctum-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/RBAC-6C63FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-
+**Languages & Libraries**
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-</div>
+**Analytical Methods**
+<p>
+<img src="https://img.shields.io/badge/EDA-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Cleaning-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Feature%20Engineering-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Reshaping-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Quality-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Time%20Series-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Statistics-4B0082?style=for-the-badge"/>
+</p>
+
+**Visualisation & BI**
+<p>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dashboard%20Design-E97627?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+</p>
+
+**Databases**
+<p>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+**Data Pipelines & Automation**
+<p>
+<img src="https://img.shields.io/badge/API%20Integration-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cron%20Scheduling-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+**Environment**
+<p>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+</p>
 
 ---
 
-<div align="center">
+## Featured Projects
 
-*"I build the invisible layer that powers everything."*
+| Project | Tools | Description |
+|---------|-------|-------------|
+| **[HIV Surveillance Dashboard: Africa](https://github.com/1-dara/hiv-surveillance)** | Python · WHO GHO API · PostgreSQL · Tableau | End-to-end public health pipeline across 54 African countries (2000–2025). Documented 43% missing new-infection data honestly and built a dashboard showing South Africa's dominance and Nigeria's trajectory. |
+| **[Maternal & Child Health Dashboard: Africa](https://github.com/1-dara/maternal-child-health)** | Python · WHO + World Bank APIs · PostgreSQL · Tableau | Combined two API formats (OData and JSON), merged on country + year. Identified the **"ANC paradox"** in Nigeria (63% antenatal care but the highest maternal mortality in Africa) and Sierra Leone's 1,250-point reduction as the continent's biggest success. |
+| **[Live Crypto Market Tracker](https://github.com/1-dara/live-crypto-data)** | Python · GitHub Actions · Google Sheets · Looker Studio | **Fully automated pipeline:** fetches live CoinGecko API data hourly via GitHub Actions → Google Sheets `IMPORTDATA` → Looker Studio. The `last_updated_utc` column proves the pipeline is live. |
+| **[Live Weather Dashboard](https://github.com/1-dara/live-weather-data)** | Python · GitHub Actions · Google Sheets · Looker Studio | Same hourly automation pattern, applied to 15 African cities. Includes a map, scatter plot (temperature vs. wind speed), and gauge chart. |
+| **[Hospital Readmission Risk Analysis](https://github.com/1-dara/healthcare-readmission)** | Python · PostgreSQL · Tableau | Analysed 99,493 patient encounters. Found that younger patients (20–30) and those with prior ER visits were highest risk — contradicting the assumption that older patients drive readmissions. |
+| **[Loan Default Risk Analysis](https://github.com/1-dara/loan-default-risk)** | Python · Tableau | Sampled 50,000 Lending Club loans, cleaned to 44,005 with definitive outcomes. Built a dashboard revealing a 22.36% capital default rate across loan grades. |
+| **[Telco Customer Churn](https://github.com/1-dara/telco-churn)** | Python · Tableau | Analysed 7,032 telecom customers. Showed that month-to-month contracts and early tenure are the strongest churn predictors. |
+| **[British Airways Customer Experience](https://github.com/1-dara/british-airways-customer-experience)** | Python · Tableau | Analysed 3,456 Skytrax reviews. Identified WiFi and Inflight Entertainment as the weakest services and "never fly British Airways again" as the top complaint. |
 
 ---
 
-<div align="left">
+## What I Do Differently
 
-##  GitHub Activity
+Most analyst portfolios show dashboards. Mine shows the **full pipeline**:
+
+1. **I build the data source.** I write Python scripts to pull live data from public APIs (WHO, World Bank, CoinGecko, Open-Meteo) and clean it.
+2. **I automate it.** GitHub Actions runs my scripts hourly. The dashboards update without manual intervention.
+3. **I document the data quality.** When 43% of a column is missing, I say so in the README rather than hiding it.
+4. **I connect the backend to the analysis.** I understand database schemas, query performance, and data integrity — because I've built backends.
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
@@ -89,20 +118,11 @@ I enjoy solving complex backend problems and writing clean, maintainable code th
 
 ---
 
-<div align="left">
-
 ### Thanks for stopping by! 👋
 
-If you're building something interesting or looking for a backend engineer, I'd love to connect.
+If you're hiring for a **Data Analyst** or **Analytics Engineer** who can build the whole pipeline — not just the dashboard — I'd love to connect.
 
--  **Email:** [ireneokon01@gmail.com](mailto:ireneokon01@gmail.com)
--  **Portfolio:** https://irene-okon.vercel.app
--  **GitHub:** https://github.com/1-dara
-
----
-
-<div align="left">
-
-If you like my work, consider giving a ⭐ to a repository or connecting with me.
-
-</div>
+- **Email:** [ireneokon01@gmail.com](mailto:ireneokon01@gmail.com)
+- **Portfolio:** https://irene-okon.vercel.app
+- **LinkedIn:** [Irene Okon](https://linkedin.com/in/irene-okon-1a7005432)
+- **GitHub:** https://github.com/1-dara
