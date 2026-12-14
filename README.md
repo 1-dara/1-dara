@@ -9,6 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1-dara)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ireneokon01@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/irene-okon-1a7005432)
+[![Threads](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@i_dara01)
 
 ![](https://komarev.com/ghpvc/?username=1-dara&style=for-the-badge&color=blueviolet)
 
@@ -140,3 +141,4 @@ If you're hiring for a **Data Engineer, Data Analyst, or Analytics Engineer** wh
 - **Portfolio:** https://irene-okon.vercel.app
 - **LinkedIn:** [Irene Okon](https://linkedin.com/in/irene-okon-1a7005432)
 - **GitHub:** https://github.com/1-dara
+- **Threads:** [@i_dara01](https://www.threads.net/@i_dara01)
