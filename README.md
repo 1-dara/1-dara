@@ -3,7 +3,7 @@
 <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="150"/>
 
 # Hi, I'm Irene <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/>
-### Data Analyst with a Backend Edge
+### Data Engineer & Analyst
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://irene-okon.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1-dara)
@@ -18,12 +18,15 @@
 
 ## About Me
 
-I'm a **Data Analyst who builds the full pipeline**. I don't just create dashboards — I write the Python scripts that pull data from APIs, design the PostgreSQL databases that store it, run the SQL analysis that finds the insights, and build the Tableau/Looker Studio dashboards that communicate them.
+I'm a **Data Engineer & Analyst** with three years of experience across analytics, backend development, and operations. I don't just create dashboards — I write the Python scripts that pull data from APIs, design the PostgreSQL databases that store it, run the SQL analysis that finds the insights, transform data with dbt, and build the Tableau/Looker Studio dashboards that communicate them.
+
+I currently work at Edgard Consulting, where I design Python-based data pipelines, run security intelligence analysis, and build Tableau and Looker Studio dashboards for decision-makers. Before that, I spent more than a year at Kinetech Digital Design as a Data Analyst and Junior Software Developer.
 
 Because of my backend engineering background, I understand data at the source: how it's structured, where it breaks, and how to automate it so dashboards update themselves without manual work. Most analysts stop at the visualization. I build the engine behind it.
 
-- **Focused on:** Public health, finance, and live data pipelines.
+- **Focused on:** Public health, finance, product, and business analytics.
 - **Differentiator:** I automate my own data pipelines using GitHub Actions — two of my dashboards update themselves hourly.
+- **Open to:** Data, analytics, and business-focused roles across health, finance, product, and business.
 
 ---
 
@@ -61,9 +64,10 @@ Because of my backend engineering background, I understand data at the source: h
 <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
 </p>
 
-**Databases**
+**Databases & Warehousing**
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
 </p>
 
 **Data Pipelines & Automation**
@@ -72,6 +76,15 @@ Because of my backend engineering background, I understand data at the source: h
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Cron%20Scheduling-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+**Product & Business**
+<p>
+<img src="https://img.shields.io/badge/Requirements%20Gathering-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/KPI%20Definition-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Stakeholder%20Communication-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Risk%20Assessment-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agile%20%26%20Scrum-4B0082?style=for-the-badge"/>
 </p>
 
 **Environment**
@@ -86,13 +99,13 @@ Because of my backend engineering background, I understand data at the source: h
 
 | Project | Tools | Description |
 |---------|-------|-------------|
-| **[HIV Surveillance Dashboard: Africa](https://github.com/1-dara/hiv-surveillance)** | Python · WHO GHO API · PostgreSQL · Tableau | End-to-end public health pipeline across 54 African countries (2000–2025). Documented 43% missing new-infection data honestly and built a dashboard showing South Africa's dominance and Nigeria's trajectory. |
-| **[Maternal & Child Health Dashboard: Africa](https://github.com/1-dara/maternal-child-health)** | Python · WHO + World Bank APIs · PostgreSQL · Tableau | Combined two API formats (OData and JSON), merged on country + year. Identified the **"ANC paradox"** in Nigeria (63% antenatal care but the highest maternal mortality in Africa) and Sierra Leone's 1,250-point reduction as the continent's biggest success. |
-| **[Live Crypto Market Tracker](https://github.com/1-dara/live-crypto-data)** | Python · GitHub Actions · Google Sheets · Looker Studio | **Fully automated pipeline:** fetches live CoinGecko API data hourly via GitHub Actions → Google Sheets `IMPORTDATA` → Looker Studio. The `last_updated_utc` column proves the pipeline is live. |
-| **[Live Weather Dashboard](https://github.com/1-dara/live-weather-data)** | Python · GitHub Actions · Google Sheets · Looker Studio | Same hourly automation pattern, applied to 15 African cities. Includes a map, scatter plot (temperature vs. wind speed), and gauge chart. |
-| **[Hospital Readmission Risk Analysis](https://github.com/1-dara/healthcare-readmission)** | Python · PostgreSQL · Tableau | Analysed 99,493 patient encounters. Found that younger patients (20–30) and those with prior ER visits were highest risk — contradicting the assumption that older patients drive readmissions. |
+| **[HIV Surveillance Dashboard: Africa](https://github.com/1-dara/hiv-surveillance)** | Python · WHO GHO API · PostgreSQL · dbt · Tableau | End-to-end public health pipeline across 54 African countries (2000–2025). Documented 43% missing new-infection data honestly and built a dashboard showing South Africa's dominance and Nigeria's trajectory. Includes a [dbt transformation layer](https://github.com/1-dara/dbt-hiv-transforms). |
 | **[Loan Default Risk Analysis](https://github.com/1-dara/loan-default-risk)** | Python · Tableau | Sampled 50,000 Lending Club loans, cleaned to 44,005 with definitive outcomes. Built a dashboard revealing a 22.36% capital default rate across loan grades. |
 | **[Telco Customer Churn](https://github.com/1-dara/telco-churn)** | Python · Tableau | Analysed 7,032 telecom customers. Showed that month-to-month contracts and early tenure are the strongest churn predictors. |
+| **[Live Crypto Market Tracker](https://github.com/1-dara/live-crypto-data)** | Python · GitHub Actions · Google Sheets · Looker Studio | **Fully automated pipeline:** fetches live CoinGecko API data hourly via GitHub Actions → Google Sheets `IMPORTDATA` → Looker Studio. The `last_updated_utc` column proves the pipeline is live. |
+| **[Maternal & Child Health Dashboard: Africa](https://github.com/1-dara/maternal-child-health)** | Python · WHO + World Bank APIs · PostgreSQL · Tableau | Combined two API formats (OData and JSON), merged on country + year. Identified the **"ANC paradox"** in Nigeria (63% antenatal care but the highest maternal mortality in Africa) and Sierra Leone's 1,250-point reduction as the continent's biggest success. |
+| **[Live Weather Dashboard](https://github.com/1-dara/live-weather-data)** | Python · GitHub Actions · Google Sheets · Looker Studio | Same hourly automation pattern, applied to 15 African cities. Includes a map, scatter plot (temperature vs. wind speed), and gauge chart. |
+| **[Hospital Readmission Risk Analysis](https://github.com/1-dara/healthcare-readmission)** | Python · PostgreSQL · Tableau | Analysed 99,493 patient encounters. Found that younger patients (20–30) and those with prior ER visits were highest risk — contradicting the assumption that older patients drive readmissions. |
 | **[British Airways Customer Experience](https://github.com/1-dara/british-airways-customer-experience)** | Python · Tableau | Analysed 3,456 Skytrax reviews. Identified WiFi and Inflight Entertainment as the weakest services and "never fly British Airways again" as the top complaint. |
 
 ---
@@ -102,9 +115,10 @@ Because of my backend engineering background, I understand data at the source: h
 Most analyst portfolios show dashboards. Mine shows the **full pipeline**:
 
 1. **I build the data source.** I write Python scripts to pull live data from public APIs (WHO, World Bank, CoinGecko, Open-Meteo) and clean it.
-2. **I automate it.** GitHub Actions runs my scripts hourly. The dashboards update without manual intervention.
-3. **I document the data quality.** When 43% of a column is missing, I say so in the README rather than hiding it.
-4. **I connect the backend to the analysis.** I understand database schemas, query performance, and data integrity — because I've built backends.
+2. **I transform it with dbt.** I use dbt to build clean, documented, tested models that dashboards can trust.
+3. **I automate it.** GitHub Actions runs my scripts hourly. The dashboards update without manual intervention.
+4. **I document the data quality.** When 43% of a column is missing, I say so in the README rather than hiding it.
+5. **I connect the backend to the analysis.** I understand database schemas, query performance, and data integrity — because I've built backends.
 
 ---
 
@@ -120,7 +134,7 @@ Most analyst portfolios show dashboards. Mine shows the **full pipeline**:
 
 ### Thanks for stopping by! 👋
 
-If you're hiring for a **Data Analyst** or **Analytics Engineer** who can build the whole pipeline — not just the dashboard — I'd love to connect.
+If you're hiring for a **Data Engineer, Data Analyst, or Analytics Engineer** who can build the whole pipeline — not just the dashboard — I'd love to connect.
 
 - **Email:** [ireneokon01@gmail.com](mailto:ireneokon01@gmail.com)
 - **Portfolio:** https://irene-okon.vercel.app
