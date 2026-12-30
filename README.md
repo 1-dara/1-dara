@@ -17,17 +17,18 @@
 
 ---
 
+
 ## About Me
 
-I'm a **Data Engineer & Analyst** with three years of experience across analytics, backend development, and operations. I don't just create dashboards — I write the Python scripts that pull data from APIs, design the PostgreSQL databases that store it, run the SQL analysis that finds the insights, transform data with dbt, and build the Tableau/Looker Studio dashboards that communicate them.
+I'm a **Data Analyst & Engineer** with 4+ years of experience spanning data analytics, data engineering, product analysis, project management, and digital operations. I work across the data lifecycle — from extracting and transforming data to analysing business performance, developing data pipelines, monitoring KPIs, and building dashboards that communicate actionable insights.
 
-I currently work at Edgard Consulting, where I design Python-based data pipelines, run security intelligence analysis, and build Tableau and Looker Studio dashboards for decision-makers. Before that, I spent more than a year at Kinetech Digital Design as a Data Analyst and Junior Software Developer.
+I currently work at Edgard Consulting, where I conduct security intelligence analysis, develop Python-based data pipelines, perform pre-travel risk assessments, and build Tableau and Looker Studio dashboards. Previously, I worked at SavingsBox as a **Data & Product Analyst / Data Engineer**, analysing financial and product performance, structuring business datasets, monitoring loan portfolio metrics, and developing management dashboards. At KineTech Digital Design, I combined data analysis and engineering responsibilities with software testing, quality assurance, and motion design.
 
-Because of my backend engineering background, I understand data at the source: how it's structured, where it breaks, and how to automate it so dashboards update themselves without manual work. Most analysts stop at the visualization. I build the engine behind it.
+My experience extends beyond data analysis and engineering to project coordination, operations management, production management, and stakeholder engagement. I enjoy combining analytical thinking, technical problem-solving, and cross-functional collaboration to support informed business decisions and effective project delivery.
 
-- **Focused on:** Public health, finance, product, and business analytics.
-- **Differentiator:** I automate my own data pipelines using GitHub Actions — two of my dashboards update themselves hourly.
-- **Open to:** Data, analytics, and business-focused roles across health, finance, product, and business.
+- **Focused on:** Data Analytics, Data Engineering, Product Analytics, Business Intelligence, Finance, and Technology.
+- **Differentiator:** I work across the data lifecycle, from API integration and data transformation to analysis, automation, and dashboard development.
+- **Open to:** Data Analyst, Data Engineer, Analytics Engineer, Product Analyst, BI Analyst, and Project Management opportunities.
 
 ---
 
